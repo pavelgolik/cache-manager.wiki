@@ -39,11 +39,11 @@ compute nodes is expected to be unsafe.
  * The CacheManager client can be used as a replacement for the  `cp` command in a scripting layer. For example:
 
 <pre>
-    # retrieve /bigstorage/my/file.dat from file server and store it locally
-    # generate output on local storage
-    sort $(cf /bigstorage/my/file.dat) > /localstorage/${USER}/my/sorted.dat
-    # copy (managed) output to file server
-    cf -cp /localstorage/${USER}/my/sorted.dat /bigstorage/my/file.dat
+# retrieve /bigstorage/my/file.dat from file server and store it locally
+# generate output on local storage
+sort $(cf /bigstorage/my/file.dat) > /localstorage/${USER}/my/sorted.dat
+# copy (managed) output to file server
+cf -cp /localstorage/${USER}/my/sorted.dat /bigstorage/my/file.dat
 </pre>
 
    
