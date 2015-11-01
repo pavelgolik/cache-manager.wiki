@@ -20,11 +20,10 @@ Multiple files can be cached all at once by using "bundle" files.
 Such a bundle file combines a set of files which are listed in a simple text file (one file including full path per line)
 <pre>
 # list all used files
-cat > files.bundle <<<EOF
-/path/to/file/a
+echo "/path/to/file/a
 /path/to/file/b
 /path/to/file/c
-EOF
+" > files.bundle
 
 # copy all files in the bundle to the local hard disk
 cachedBundle=$(cf files.bundle)
