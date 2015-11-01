@@ -1,4 +1,4 @@
-By default, CacheManager server will write usage statistics to a log file. The logging interval can be set by the [Configuration configuration] parameter `STAT_INTERVAL`. The gathered statistics can be used to evaluate the effectiveness of a particular CacheManager setup.
+By default, CacheManager server will write usage statistics to a log file. The logging interval can be set by the [[configuration]] parameter `STAT_INTERVAL`. The gathered statistics can be used to evaluate the effectiveness of a particular CacheManager setup.
 
 ## Example
 
