@@ -3,7 +3,7 @@ network reachable machine. It's recommended to use a dedicated machine and not t
 
 The default configuration can be changed in the file
 `settings.py`. Both server and clients have additional configuration
-files. See also [Configuration]
+files. See also [[Configuration]]
 
 ## Requirements
 
