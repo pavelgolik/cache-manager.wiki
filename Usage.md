@@ -53,7 +53,7 @@ See also [[Configuration]].
 
 # Python API
 The CacheManager offers its functionality also as a Python module
-<pre>
+```
 import cachemanager
 
 ...
@@ -71,7 +71,7 @@ cachemanager.client.CmClient(config, False)
 cachedFiles = []
 for f in files:
     cachedFiles.append(client.fetch(f)
-</pre>
+```
 
 
 
