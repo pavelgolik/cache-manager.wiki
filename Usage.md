@@ -36,7 +36,7 @@ Bundle files are expected to have a file name ending in `.bundle`.
 # Configuration
 User-specific configuration file: `~/.cmclient`.
 
-See also [Configuration].
+See also [[Configuration]].
 
 # Options
   * get local copy: `cf [options] <filename>`
