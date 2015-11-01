@@ -1,4 +1,3 @@
-# Usage
 The CacheManager client `cf` receives the requested file as command line argument. The path of the local copy is return on stdout.
 
 ## Retrieve Files from a File Server
