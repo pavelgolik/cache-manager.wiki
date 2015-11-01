@@ -1,0 +1,1 @@
+See [GNU GPL v3](https://github.com/pavelgolik/cache-manager/blob/master/LICENSE)
